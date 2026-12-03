@@ -1,1 +1,1 @@
-Evaluation of LLM powered Applications and Workflows
+Evaluation of LLM powered Applications
